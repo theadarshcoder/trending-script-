@@ -1,29 +1,31 @@
 # HookLab Script Workspace
 
-A light-themed script drafting workspace for short-form video creators.
+HookLab is a small React workspace for drafting short-form video scripts.
 
-## Stack
+The app keeps the writing area in the middle, with review notes, trend context, and pacing feedback in a separate sidebar. The goal was to make it feel closer to a practical creator tool than a flashy concept screen.
+
+## What is in the project
+
+- a script editor split into hook, body, and CTA sections
+- a light workspace layout with sidebar navigation
+- a review panel for score, suggestions, and diagnostics
+- responsive styling for desktop and smaller screens
+
+## Tech
 
 - React
 - Vite
 - Tailwind CSS
 - Framer Motion
 
-## Features
-
-- Script drafting layout with separate hook, body, and CTA sections
-- Review sidebar with score, suggestions, trend context, and diagnostics
-- Clean light theme with a product-style workspace layout
-- Responsive interface for desktop and smaller screens
-
-## Run locally
+## Local setup
 
 ```bash
 npm install
 npm run dev
 ```
 
-## Build
+## Production build
 
 ```bash
 npm run build
