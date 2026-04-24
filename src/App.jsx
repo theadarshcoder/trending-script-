@@ -170,10 +170,10 @@ function App() {
                 Workspace status
               </div>
               <div className="mt-2 font-heading text-lg font-bold tracking-tight text-slate-900">
-                Draft assistant ready
+                Workspace ready
               </div>
               <p className="mt-3 text-sm leading-6 text-slate-500">
-                Keep the structure simple and let the AI suggestions sharpen the draft instead of replacing it.
+                Keep the structure simple and use the review panel to tighten the script without overcomplicating the draft.
               </p>
             </div>
           </div>
@@ -191,13 +191,13 @@ function App() {
                 <div className="flex flex-col gap-5 xl:flex-row xl:items-start xl:justify-between">
                   <div>
                     <div className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-                      Creator Script Assistant
+                      Creator Script Workspace
                     </div>
                     <h1 className="font-heading mt-2 text-3xl font-extrabold tracking-tight text-slate-900 md:text-4xl">
                       New reel script
                     </h1>
                     <p className="mt-3 max-w-2xl text-sm leading-7 text-slate-600">
-                      Build your draft in the center, review AI feedback on the right, and keep the layout focused on actual writing instead of decorative effects.
+                      Build the draft in the center, review structured notes on the right, and keep the layout focused on writing instead of decoration.
                     </p>
                   </div>
 
@@ -288,7 +288,7 @@ function App() {
                   </div>
                   <div className="rounded-2xl border border-slate-300 bg-slate-50 px-4 py-4">
                     <div className="text-xs font-semibold uppercase tracking-wider text-slate-500">
-                      Assistant note
+                      Editorial note
                     </div>
                     <div className="mt-2 text-sm leading-6 text-slate-700">
                       Keep the structure practical. Avoid making the UI feel like a concept demo.
@@ -378,7 +378,7 @@ function App() {
           <motion.aside variants={card} className="flex flex-col gap-6 xl:col-span-4">
             <div className="rounded-[28px] border border-slate-300 bg-white p-6 shadow-[0_16px_40px_-28px_rgba(15,23,42,0.18)]">
               <div className="font-heading text-lg font-bold tracking-tight text-slate-900">
-                AI review
+                Script review
               </div>
               <p className="mt-2 text-sm leading-6 text-slate-600">
                 Structured feedback instead of decorative metrics.
